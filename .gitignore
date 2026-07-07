@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+
+.conversation_history.json
+.conversation_history.json.tmp
+
+.venv/
+venv/
+env/
+
+*.log
+*.tmp

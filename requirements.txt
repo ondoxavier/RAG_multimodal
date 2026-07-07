@@ -1,0 +1,10 @@
+pandas
+openpyxl
+streamlit
+langchain
+langchain-core
+langchain-community
+pypdf
+python-docx
+python-pptx
+xlrd
